@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "112303569236",
+    "firebase_url": "https://lab-10-de37a-default-rtdb.firebaseio.com",
+    "project_id": "lab-10-de37a",
+    "storage_bucket": "lab-10-de37a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:112303569236:android:7d69cb083962abb175f0c1",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "112303569236-llckd0e3abvgoapckhu1naqo9g1t210a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBucr0yWREWd846sgINaYqktb3c2UVyuqQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "112303569236-llckd0e3abvgoapckhu1naqo9g1t210a.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
